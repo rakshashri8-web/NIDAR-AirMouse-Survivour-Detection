@@ -1,0 +1,8 @@
+*.pth
+*.pt
+*.ckpt
+models/
+dataset/
+__pycache__/
+.venv/
+venv/
